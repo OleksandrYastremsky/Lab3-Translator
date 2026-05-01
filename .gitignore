@@ -1,33 +1,26 @@
-# Віртуальне оточення (назване прізвищем студента — не комітимо)
 *venv*/
 *-venv/
 venv/
 .venv/
 env/
 
-# Кеш Python
 __pycache__/
 *.py[cod]
 *$py.class
 *.so
 
-# Distribution / packaging
 build/
 dist/
 *.egg-info/
 *.egg
 
-# VSCode
 .vscode/
 *.code-workspace
 
-# PyCharm / IntelliJ
 .idea/
 
-# OS
 .DS_Store
 Thumbs.db
 
-# Логи / тимчасові файли
 *.log
 *.tmp
